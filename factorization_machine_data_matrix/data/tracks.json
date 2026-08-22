@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "song 1",
+    "genre": "Jazz",
+    "likes": 1250
+  },
+  {
+    "id": 2,
+    "name": "song 2",
+    "genre": "Pop",
+    "likes": 2300
+  },
+  {
+    "id": 3,
+    "name": "song 3",
+    "genre": "Rock",
+    "likes": 980
+  }
+]
